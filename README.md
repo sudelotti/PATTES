@@ -2,6 +2,10 @@
 
 PATTES, öğrencilerin ders çalışırken odaklarını artırmayı, sağlıklı bir oturuş pozisyonu kazanmalarını ve en büyük dikkat dağıtıcı olan telefondan uzaklaşmalarını sağlayan yapay zeka destekli, interaktif bir masaüstü asistan robotudur.
 
+### Proje Yürütücüleri
+Sude Kaya
+Engin Deniz Saraç
+
 ## 🌟 Temel Özellikler
 
 ### 🗣️ Sesli Yapay Zeka Asistanı ("Pattes")
